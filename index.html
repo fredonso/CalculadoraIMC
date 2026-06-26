@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora de IMC</title>
+</head>
+<body>
+    <section id="bloco">
+        <div class="campo">
+            <input class="campo pergunta" id="peso" placeholder="Seu peso em quilogramas">
+            <input class="campo pergunta" id="altura" placeholder="Sua altura em metros">
+            <button class="campo" id="botaoCalcular" onclick="calcular()">Calcular</button>
+        </div>
+        <p class="campo" id="imc"></p>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
